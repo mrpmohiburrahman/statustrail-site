@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StatusTrail</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 8px;
+      padding: 3rem 2.5rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    .back { font-size: 0.88rem; margin-bottom: 1.5rem; }
+    .back a { color: #0073ea; text-decoration: none; }
+    .back a:hover { text-decoration: underline; }
+    h1 { font-size: 1.9rem; margin-bottom: 0.3rem; }
+    .meta { font-size: 0.88rem; color: #666; margin-bottom: 2.5rem; }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid #ebebeb;
+      color: #111;
+    }
+    p { margin-bottom: 0.9rem; font-size: 0.96rem; color: #333; }
+    ul { margin: 0.4rem 0 0.9rem 1.4rem; font-size: 0.96rem; color: #333; }
+    ul li { margin-bottom: 0.35rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+    table th, table td {
+      text-align: left;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid #e0e0e0;
+    }
+    table th { background: #f5f5f5; font-weight: 600; }
+    a { color: #0073ea; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e8e8e8;
+      font-size: 0.82rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="back"><a href="/">&larr; Back to StatusTrail</a></p>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> StatusTrail &nbsp;&middot;&nbsp;
+      <strong>Effective date:</strong> May 12, 2026 &nbsp;&middot;&nbsp;
+      <strong>Controller:</strong> Md. Mohibur Rahman
+    </p>
+
+    <!-- ─── 1. Who we are ─────────────────────────────────────────────── -->
+    <h2>1. Who We Are</h2>
+    <p>
+      StatusTrail is a monday.com marketplace application developed and operated by
+      <strong>Md. Mohibur Rahman</strong> ("we", "us", or "our"), an individual developer.
+      Contact: <a href="mailto:mrpmohiburrahman@gmail.com">mrpmohiburrahman@gmail.com</a>.
+    </p>
+    <p>
+      StatusTrail monitors board item status columns, tracks SLA timers, and delivers
+      in-app notifications when breach thresholds are exceeded. It runs entirely on
+      monday-code infrastructure — monday.com's own managed hosting environment — with no
+      external servers, external databases, or third-party cloud providers operated by us.
+    </p>
+
+    <!-- ─── 2. Data we collect ────────────────────────────────────────── -->
+    <h2>2. Data We Collect and Why</h2>
+    <p>
+      We collect only the data necessary to deliver SLA monitoring and breach alerting.
+      The table below lists every category of data stored by StatusTrail.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Example</th>
+          <th>Purpose</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>account_id</td>
+          <td>Numeric monday account identifier</td>
+          <td>Isolate data per monday account (multi-tenancy)</td>
+          <td>monday OAuth token / <code>account:read</code></td>
+        </tr>
+        <tr>
+          <td>board_id</td>
+          <td>Numeric board identifier</td>
+          <td>Identify which boards are monitored</td>
+          <td>monday API / <code>boards:read</code></td>
+        </tr>
+        <tr>
+          <td>item_id</td>
+          <td>Numeric item identifier</td>
+          <td>Track SLA state per item</td>
+          <td>monday API / <code>boards:read</code></td>
+        </tr>
+        <tr>
+          <td>column_id</td>
+          <td>Status column identifier</td>
+          <td>Know which column to watch</td>
+          <td>monday API / <code>boards:read</code></td>
+        </tr>
+        <tr>
+          <td>user_id</td>
+          <td>Numeric monday user identifier</td>
+          <td>Scope data to requesting user; display in audit trail</td>
+          <td>monday OAuth / <code>me:read</code>, <code>users:read</code></td>
+        </tr>
+        <tr>
+          <td>Status value</td>
+          <td>"In Progress", "Done" (label only)</td>
+          <td>Detect status transitions for SLA timer events</td>
+          <td>monday API / <code>boards:read</code></td>
+        </tr>
+        <tr>
+          <td>Timestamps</td>
+          <td>ISO-8601 datetime of status change</td>
+          <td>Calculate SLA elapsed time and breach thresholds</td>
+          <td>monday API / <code>boards:read</code></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><strong>What we do NOT collect or store:</strong></p>
+    <ul>
+      <li>Item names or titles</li>
+      <li>Update or comment text</li>
+      <li>File attachments or their contents</li>
+      <li>Email addresses</li>
+      <li>Real names or personal contact details</li>
+      <li>Any data from boards not explicitly configured for monitoring</li>
+    </ul>
+
+    <!-- ─── 3. Legal basis ────────────────────────────────────────────── -->
+    <h2>3. Legal Basis for Processing (GDPR)</h2>
+    <p>
+      We process the data identified in Section 2 on the basis of <strong>contract performance</strong>
+      (GDPR Article 6(1)(b)) — the processing is necessary to deliver the SLA monitoring
+      service you installed from the monday marketplace. Where we collect user_id to attribute
+      audit events, we rely on our <strong>legitimate interest</strong> (GDPR Article 6(1)(f))
+      in providing accurate, per-user operational logs.
+    </p>
+
+    <!-- ─── 4. OAuth scopes ───────────────────────────────────────────── -->
+    <h2>4. OAuth Permissions We Request</h2>
+    <table>
+      <thead>
+        <tr><th>Scope</th><th>Reason</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>me:read</code></td><td>Identify the current user to scope stored data per account</td></tr>
+        <tr><td><code>account:read</code></td><td>Read account metadata for multi-tenant data isolation</td></tr>
+        <tr><td><code>boards:read</code></td><td>Read board structure, status columns, and item events</td></tr>
+        <tr><td><code>notifications:write</code></td><td>Deliver in-app monday notifications when an SLA breach is detected</td></tr>
+        <tr><td><code>users:read</code></td><td>Resolve user names for display in audit trail views</td></tr>
+      </tbody>
+    </table>
+    <p>We do not request write access to boards, items, or any data beyond what is listed above.</p>
+
+    <!-- ─── 5. Sub-processors ─────────────────────────────────────────── -->
+    <h2>5. Sub-Processors</h2>
+    <p>
+      StatusTrail relies on a single sub-processor. No data is transmitted to any other
+      third-party service.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Sub-processor</th><th>Role</th><th>Location</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>monday.com Ltd.</td>
+          <td>Platform host, compute (monday-code), and key-value storage</td>
+          <td>Israel / EU (per monday.com's DPA)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      All data processed by StatusTrail is stored exclusively in monday-code storage
+      infrastructure operated by monday.com Ltd. We do not operate any additional servers,
+      databases, or cloud infrastructure.
+    </p>
+
+    <!-- ─── 6. Cookies / tracking ─────────────────────────────────────── -->
+    <h2>6. Cookies and Tracking</h2>
+    <p>
+      StatusTrail uses no tracking cookies, no analytics SDKs, and no third-party scripts
+      in its frontend. No behavioral or usage data is collected for advertising or profiling
+      purposes. The app does not set any persistent cookies in the user's browser.
+    </p>
+
+    <!-- ─── 7. Data retention ─────────────────────────────────────────── -->
+    <h2>7. Data Retention</h2>
+    <p>
+      SLA event records (board_id, item_id, column_id, status values, timestamps) are
+      retained for as long as the app is installed in your monday account. Records tied to
+      a specific item are removed automatically when the board or item is deleted on monday.
+    </p>
+    <p>
+      <strong>On app uninstall:</strong> all data associated with your account_id is
+      permanently deleted within <strong>10 business days</strong> of the uninstall event,
+      consistent with monday marketplace requirements.
+    </p>
+
+    <!-- ─── 8. Your rights (GDPR) ─────────────────────────────────────── -->
+    <h2>8. Your Rights Under GDPR</h2>
+    <p>If you are located in the EEA, UK, or Switzerland, you have the following rights:</p>
+    <ul>
+      <li><strong>Access (Art. 15):</strong> Request a copy of the data we hold about your account.</li>
+      <li><strong>Rectification (Art. 16):</strong> Request correction of inaccurate data.</li>
+      <li><strong>Erasure (Art. 17):</strong> Request deletion of all data associated with your account (see below).</li>
+      <li><strong>Restriction (Art. 18):</strong> Request that processing be restricted while a dispute is pending.</li>
+      <li><strong>Portability (Art. 20):</strong> Receive your data in a structured, machine-readable format.</li>
+      <li><strong>Objection (Art. 21):</strong> Object to processing based on legitimate interest.</li>
+    </ul>
+
+    <h2>9. Right to Erasure — How to Request (GDPR Article 17)</h2>
+    <p>
+      You may request deletion of all data StatusTrail holds about your monday account at
+      any time by:
+    </p>
+    <ul>
+      <li>
+        <strong>Uninstalling the app</strong> from your monday account. This triggers automatic
+        deletion of all associated records within 10 business days.
+      </li>
+      <li>
+        <strong>Emailing us</strong> at
+        <a href="mailto:mrpmohiburrahman@gmail.com">mrpmohiburrahman@gmail.com</a> with
+        subject line "Data Deletion Request — StatusTrail" and your monday account_id or
+        the email address associated with your monday account. We will confirm deletion
+        within 10 business days.
+      </li>
+    </ul>
+    <p>
+      Because StatusTrail stores only opaque numeric IDs (no names, no email addresses,
+      no PII), deletion means permanently removing records keyed to your account_id, board_id,
+      and item_id from monday-code storage.
+    </p>
+
+    <!-- ─── 10. Data security ─────────────────────────────────────────── -->
+    <h2>10. Data Security</h2>
+    <p>
+      All data is stored within monday-code's managed infrastructure, which provides
+      encryption at rest and in transit. Access to stored data is authenticated via
+      monday's signed JWT tokens on every request. We do not hold long-lived credentials
+      that could expose data outside the monday platform.
+    </p>
+
+    <!-- ─── 11. International transfers ──────────────────────────────── -->
+    <h2>11. International Data Transfers</h2>
+    <p>
+      Data is stored on infrastructure operated by monday.com Ltd., which publishes its
+      own Data Processing Addendum (DPA) and Standard Contractual Clauses for international
+      transfers. We do not independently transfer data outside monday's infrastructure.
+    </p>
+
+    <!-- ─── 12. Children ──────────────────────────────────────────────── -->
+    <h2>12. Children's Privacy</h2>
+    <p>
+      StatusTrail is a business productivity tool intended for use by adults in a professional
+      context. We do not knowingly collect data from individuals under the age of 16.
+    </p>
+
+    <!-- ─── 13. Changes ───────────────────────────────────────────────── -->
+    <h2>13. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy when the app's data practices change. Material
+      changes will be communicated via a monday in-app notification or by updating the
+      effective date above. Continued use of StatusTrail after the effective date constitutes
+      acceptance of the revised policy.
+    </p>
+
+    <!-- ─── 14. Contact ───────────────────────────────────────────────── -->
+    <h2>14. Contact</h2>
+    <p>
+      For questions, access requests, or erasure requests, contact:<br />
+      <strong>Md. Mohibur Rahman</strong><br />
+      <a href="mailto:mrpmohiburrahman@gmail.com">mrpmohiburrahman@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Md. Mohibur Rahman. StatusTrail is not affiliated with monday.com Ltd.
+    </footer>
+  </div>
+</body>
+</html>
